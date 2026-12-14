@@ -2196,3 +2196,61 @@ body a:not(.mpho-glow-button):not(.studio-cta):not(.tw-shutter-hero__cta):not(.b
   color: #000000 !important;
   opacity: 1 !important;
 }
+
+
+/* State-specific overrides are intentionally more specific than older component rules. */
+body .mpho-glow-button,
+body .studio-cta,
+body .tw-shutter-hero__cta,
+body .button-with-icon,
+body .services-page .service-capability-cta,
+body .contact-page .enquiry-next,
+body #studio-mpho-mobile-menu .mobile-menu-cta {
+  background: #F1D28B !important;
+  color: #000000 !important;
+  border: 0 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+body .mpho-glow-button *,
+body .studio-cta *,
+body .tw-shutter-hero__cta *,
+body .button-with-icon *,
+body .services-page .service-capability-cta *,
+body .contact-page .enquiry-next *,
+body #studio-mpho-mobile-menu .mobile-menu-cta * {
+  color: #000000 !important;
+}
+body .mpho-glow-button:hover,
+body .mpho-glow-button:focus-visible,
+body .studio-cta:hover,
+body .studio-cta:focus-visible,
+body .tw-shutter-hero__cta:hover,
+body .tw-shutter-hero__cta:focus-visible,
+body .button-with-icon:hover,
+body .button-with-icon:focus-visible,
+body .services-page .service-capability-cta:hover,
+body .services-page .service-capability-cta:focus-visible,
+body .contact-page .enquiry-next:hover:not(:disabled),
+body .contact-page .enquiry-next:focus-visible,
+body #studio-mpho-mobile-menu .mobile-menu-cta:hover,
+body #studio-mpho-mobile-menu .mobile-menu-cta:focus-visible {
+  background: #F1D28B !important;
+  color: #000000 !important;
+}
+body .services-page .service-capability-cta:hover *,
+body .services-page .service-capability-cta:focus-visible *,
+body .contact-page .enquiry-next:hover *,
+body .contact-page .enquiry-next:focus-visible *,
+body #studio-mpho-mobile-menu .mobile-menu-cta:hover *,
+body #studio-mpho-mobile-menu .mobile-menu-cta:focus-visible * {
+  color: #000000 !important;
+}
+
+/* The morph-card action also has a bright-gold face, so it uses black ink there. */
+body .rmc-card .rmc-btn > .rmc-solid {
+  background: #F1D28B !important;
+}
+body .rmc-card .rmc-btn .rmc-bl-d {
+  color: #000000 !important;
+}
