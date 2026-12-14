@@ -2254,3 +2254,140 @@ body .rmc-card .rmc-btn > .rmc-solid {
 body .rmc-card .rmc-btn .rmc-bl-d {
   color: #000000 !important;
 }
+
+
+/* More comfortable editorial typography across the site. */
+body {
+  font-size: 16px !important;
+  line-height: 1.65 !important;
+}
+main.home-page p:not(.hero-credit):not(.services-concept-note):not(.services-morph-hint),
+main.inner-page p:not(.enquiry-step-label):not(.enquiry-step-count):not(.enquiry-privacy-note):not(.services-concept-note):not(.services-morph-hint),
+.direction-detail-page p {
+  font-size: 16px !important;
+  line-height: 1.75 !important;
+}
+.home-introduction-copy p,
+.home-material-copy p,
+.home-sector-copy p,
+.home-section-heading > p,
+.service-capability-card > p,
+.service-list p,
+.service-process p,
+.inner-page-intro p,
+.studio-story-copy p,
+.studio-principle-list p {
+  font-size: 16px !important;
+  line-height: 1.75 !important;
+}
+.home-section-heading > p,
+.services-feature-heading > p {
+  font-size: 16px !important;
+}
+.text-link,
+.home-sector-copy span,
+.project-card-open,
+.back-link,
+.next-project-link,
+.footer-links a {
+  font-size: 14px !important;
+}
+@media (max-width: 640px) {
+  main.home-page p:not(.hero-credit):not(.services-concept-note):not(.services-morph-hint),
+  main.inner-page p:not(.enquiry-step-label):not(.enquiry-step-count):not(.enquiry-privacy-note):not(.services-concept-note):not(.services-morph-hint),
+  .service-list p,
+  .service-capability-card > p,
+  .home-introduction-copy p {
+    font-size: 16px !important;
+    line-height: 1.7 !important;
+  }
+}
+
+/* Full-width charcoal divider for the homepage studio introduction. */
+.home-introduction {
+  display: block !important;
+  width: 100%;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: clamp(82px, 10vw, 132px) 0 !important;
+  background: #292929 !important;
+  color: #ffffff !important;
+}
+.home-introduction-inner {
+  width: min(1320px, calc(100% - 64px));
+  margin: 0 auto;
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.2fr) minmax(300px, .8fr);
+  align-items: end;
+  gap: clamp(36px, 7vw, 112px);
+}
+.home-introduction-heading h2 {
+  max-width: 16ch;
+  margin: 0;
+  color: #ffffff !important;
+  font-size: clamp(40px, 5vw, 64px) !important;
+  line-height: 1.06 !important;
+  text-wrap: balance;
+}
+.home-introduction-copy {
+  max-width: 560px;
+}
+.home-introduction-copy p {
+  margin: 0;
+  color: #ffffff !important;
+  font-size: 17px !important;
+  line-height: 1.75 !important;
+}
+/* The action is a white text link, not a filled button. */
+.home-introduction-copy > .text-link,
+.home-introduction-copy > .text-link:hover,
+.home-introduction-copy > .text-link:focus-visible {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 0;
+  margin-top: 24px;
+  padding: 0 0 5px;
+  border: 0 !important;
+  border-bottom: 1px solid #ffffff !important;
+  border-radius: 0;
+  background: transparent !important;
+  color: #ffffff !important;
+  font-size: 15px !important;
+  font-weight: 650;
+  text-decoration: none !important;
+  opacity: 1 !important;
+}
+.home-introduction-copy > .text-link:hover,
+.home-introduction-copy > .text-link:focus-visible {
+  background: transparent !important;
+  color: #ffffff !important;
+  border-bottom-color: #ffffff !important;
+  opacity: .78 !important;
+}
+.home-introduction-copy > .text-link:focus-visible {
+  outline: 2px solid #ffffff !important;
+  outline-offset: 5px;
+}
+@media (max-width: 900px) {
+  .home-introduction-inner {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .home-introduction-heading h2 {
+    max-width: 19ch;
+    font-size: clamp(36px, 7vw, 54px) !important;
+  }
+}
+@media (max-width: 640px) {
+  .home-introduction {
+    padding: 72px 0 78px !important;
+  }
+  .home-introduction-inner {
+    width: calc(100% - 40px);
+    gap: 22px;
+  }
+  .home-introduction-heading h2 {
+    font-size: clamp(32px, 9vw, 42px) !important;
+  }
+}
