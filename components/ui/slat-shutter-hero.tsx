@@ -164,7 +164,7 @@ export function SlatShutterHero({
     return (
       <section className={cn("tw-shutter-hero relative h-svh w-full overflow-hidden bg-[#171611]", className)}
         style={{ backgroundImage: `url(${coverSrc})`, backgroundSize: "cover", backgroundPosition: "center" }}>
-        <div className="absolute inset-0 bg-black/35" />
+        <div className="absolute inset-0 bg-black/60" />
         <div className="absolute inset-x-0 bottom-0 flex flex-col items-start gap-6 p-6 md:p-12">
           {kicker && <p className="text-sm text-white/80">{kicker}</p>}
           <h1 className="max-w-[1100px] text-[clamp(44px,6.4vw,96px)] font-normal leading-[1.02] tracking-[-0.045em] text-white">
@@ -206,7 +206,7 @@ export function SlatShutterHero({
           className="pointer-events-none absolute inset-0 bg-black"
           style={{ opacity: shade }}
         />
-        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-2/3 bg-gradient-to-t from-black/38 via-black/10 to-transparent" />
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-2/3 bg-gradient-to-t from-black/75 via-black/45 to-transparent" />
 
         <div className="absolute inset-x-0 bottom-0 flex flex-col items-start justify-end gap-5 p-6 md:flex-row md:items-end md:justify-between md:gap-8 md:px-12 md:pb-12">
           <div className="min-w-0">
