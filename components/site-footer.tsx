@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 
 const footerLinks = [
   { label: "Home", href: "/" },
-  { label: "Projects", href: "/projects" },
+  { label: "Design directions", href: "/projects" },
   { label: "Services", href: "/services" },
   { label: "About", href: "/about" },
   { label: "Contact", href: "/contact" },
@@ -27,7 +27,7 @@ export function SiteFooter() {
           </nav>
         )}
         <p className="footer-note">
-          © {new Date().getFullYear()} Studio Mpho. Interior design. Harare, Zimbabwe.
+          © {new Date().getFullYear()} Studio Mpho. Residential and commercial interior design. Harare, Zimbabwe.
         </p>
       </div>
     </footer>

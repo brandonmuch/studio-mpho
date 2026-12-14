@@ -9,7 +9,7 @@ import { NavBar, type NavItem } from "@/components/ui/tubelight-navbar";
 
 const navItems: NavItem[] = [
   { name: "Home", url: "/", icon: House },
-  { name: "Projects", url: "/projects", icon: Layers3 },
+  { name: "Design Directions", url: "/projects", icon: Layers3 },
   { name: "Services", url: "/services", icon: Sparkles },
   { name: "About", url: "/about", icon: Info },
   { name: "Contact", url: "/contact", icon: Mail },
@@ -69,10 +69,10 @@ export function SiteHeader() {
           <button className="mobile-menu-backdrop" type="button" aria-label="Close navigation" onClick={closeMenu} />
           <section ref={menuPanelRef} className="mobile-menu-panel" role="dialog" aria-modal="true" aria-label="Site navigation">
             <div className="mobile-menu-visual">
-              <Image src="/stitch/the_walnut_residence.jpg" alt="" fill sizes="(max-width: 640px) 100vw, 520px" />
+              <Image src="/stitch/home-residential.jpg" alt="" fill sizes="(max-width: 640px) 100vw, 520px" />
               <div className="mobile-menu-visual-caption">
-                <strong>Spaces shaped around the way you live.</strong>
-                <small>Interior design · Spatial planning · Styling</small>
+                <strong>Interiors with depth and intention.</strong>
+                <small>Residential and commercial design</small>
               </div>
             </div>
             <div className="mobile-menu-content">

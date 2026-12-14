@@ -17,11 +17,11 @@ type Enquiry = {
 
 const projectTypes = [
   "Residential interior",
-  "Commercial space",
-  "Hospitality",
-  "Retail",
+  "Commercial interior",
+  "Workplace",
+  "Retail or hospitality",
   "Renovation or redesign",
-  "Furniture and styling",
+  "A single room",
   "Something else",
 ];
 
@@ -63,41 +63,43 @@ export function ProjectEnquiryForm({ initialProject = "" }: { initialProject?: s
     Boolean(enquiry.location.trim()),
     Boolean(enquiry.brief.trim()),
     Boolean(enquiry.timeline),
-    Boolean(enquiry.budgetCurrency.trim() && Number(enquiry.budgetAmount) > 0),
+    true,
     Boolean(enquiry.name.trim() && validEmail),
   ][step];
 
   const submitEnquiry = () => {
     const recipient = process.env.NEXT_PUBLIC_CONTACT_EMAIL;
     if (!recipient) {
-      setNotice("The enquiry form is designed and ready, but the studio's recipient email has not been connected yet. Add NEXT_PUBLIC_CONTACT_EMAIL to the site environment before accepting enquiries.");
+      setNotice("The enquiry form still needs the studio's email address connected. Add NEXT_PUBLIC_CONTACT_EMAIL to the site environment before launch.");
       return;
     }
 
+    const budget = enquiry.budgetCurrency && enquiry.budgetAmount
+      ? enquiry.budgetCurrency + " " + enquiry.budgetAmount
+      : "Not shared";
     const lines = [
-      initialProject ? `Project that inspired the enquiry: ${initialProject}` : "Project that inspired the enquiry: Not specified",
-      `Project type: ${enquiry.projectType}`,
-      `Location: ${enquiry.location}`,
-      `Project brief: ${enquiry.brief}`,
-      `Ideal start: ${enquiry.timeline}`,
-      `Budget: ${enquiry.budgetCurrency} ${enquiry.budgetAmount}`,
-      `Name: ${enquiry.name}`,
-      `Email: ${enquiry.email}`,
-      `Phone: ${enquiry.phone || "Not provided"}`,
+      initialProject ? "Design direction: " + initialProject : "Design direction: Not specified",
+      "Project type: " + enquiry.projectType,
+      "Location: " + enquiry.location,
+      "Project brief: " + enquiry.brief,
+      "Ideal start: " + enquiry.timeline,
+      "Indicative budget: " + budget,
+      "Name: " + enquiry.name,
+      "Email: " + enquiry.email,
+      "Phone: " + (enquiry.phone || "Not provided"),
     ];
 
-    const subject = encodeURIComponent("New Studio Mpho project enquiry");
+    const subject = encodeURIComponent("New Studio Mpho interior design enquiry");
     const body = encodeURIComponent(lines.join("\n\n"));
-    window.location.href = `mailto:${recipient}?subject=${subject}&body=${body}`;
+    window.location.href = "mailto:" + recipient + "?subject=" + subject + "&body=" + body;
     setSubmitted(true);
   };
 
   if (submitted) {
     return (
       <div className="enquiry-success" role="status">
-        <p className="enquiry-step-label">Enquiry prepared</p>
         <h2>Thank you for sharing your plans.</h2>
-        <p>Your email app should open with the project details ready to send to Studio Mpho.</p>
+        <p>Your email app should open with the enquiry details ready to send to Studio Mpho.</p>
       </div>
     );
   }
@@ -107,24 +109,24 @@ export function ProjectEnquiryForm({ initialProject = "" }: { initialProject?: s
       <div className="enquiry-form-top">
         <div>
           <p className="enquiry-step-label">Project enquiry</p>
-          <h2 id="enquiry-form-title">A little about your space.</h2>
+          <h2 id="enquiry-form-title">Tell us about your space.</h2>
         </div>
         <span className="enquiry-step-count">{Math.round(progress)}%</span>
       </div>
       {initialProject && (
         <p className="enquiry-project-context">
-          Enquiring after <strong>{initialProject}</strong>
+          Inspired by <strong>{initialProject}</strong>
         </p>
       )}
       <div className="enquiry-progress" role="progressbar" aria-label="Enquiry completion" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(progress)}>
-        <span style={{ width: `${progress}%` }} />
+        <span style={{ width: progress + "%" }} />
       </div>
 
       <div className="enquiry-question" aria-live="polite">
         {step === 0 && (
           <>
-            <h3>What kind of project are you planning?</h3>
-            <p>Choose the option that best describes the space.</p>
+            <h3>What kind of space are you planning?</h3>
+            <p>Choose the option that best describes your project.</p>
             <div className="enquiry-choices">
               {projectTypes.map((choice) => (
                 <button type="button" key={choice} className={enquiry.projectType === choice ? "enquiry-choice is-selected" : "enquiry-choice"} aria-pressed={enquiry.projectType === choice} onClick={() => update("projectType", choice)}>
@@ -138,7 +140,7 @@ export function ProjectEnquiryForm({ initialProject = "" }: { initialProject?: s
         {step === 1 && (
           <>
             <h3>Where is the project located?</h3>
-            <p>Share the city, area and country so the studio can understand the setting.</p>
+            <p>Share the city, area and country so we can understand the setting.</p>
             <label className="enquiry-field">
               <span>Project location</span>
               <input autoFocus value={enquiry.location} onChange={(event) => update("location", event.target.value)} placeholder="City, area, country" />
@@ -148,11 +150,11 @@ export function ProjectEnquiryForm({ initialProject = "" }: { initialProject?: s
 
         {step === 2 && (
           <>
-            <h3>Tell us what you have in mind.</h3>
-            <p>What would you like to change, create or improve? Include anything that will help explain your vision.</p>
+            <h3>What would you like the space to become?</h3>
+            <p>Tell us what you want to change, create or improve. Include anything that helps us understand the feeling and function you have in mind.</p>
             <label className="enquiry-field">
-              <span>A few details about the project</span>
-              <textarea autoFocus rows={6} value={enquiry.brief} onChange={(event) => update("brief", event.target.value)} placeholder="Tell us about the space, your needs and the feeling you want it to have." />
+              <span>Your project brief</span>
+              <textarea autoFocus rows={6} value={enquiry.brief} onChange={(event) => update("brief", event.target.value)} placeholder="A few details about the space, your needs and the atmosphere you want to create." />
             </label>
           </>
         )}
@@ -160,7 +162,7 @@ export function ProjectEnquiryForm({ initialProject = "" }: { initialProject?: s
         {step === 3 && (
           <>
             <h3>When would you like to begin?</h3>
-            <p>This helps the studio understand your timing.</p>
+            <p>This helps us understand your timing.</p>
             <div className="enquiry-choices">
               {timelines.map((choice) => (
                 <button type="button" key={choice} className={enquiry.timeline === choice ? "enquiry-choice is-selected" : "enquiry-choice"} aria-pressed={enquiry.timeline === choice} onClick={() => update("timeline", choice)}>
@@ -173,12 +175,12 @@ export function ProjectEnquiryForm({ initialProject = "" }: { initialProject?: s
 
         {step === 4 && (
           <>
-            <h3>What budget have you allocated?</h3>
-            <p>Please share an approximate project budget. This is required so the studio can assess the scope realistically.</p>
+            <h3>Have you set an approximate budget?</h3>
+            <p>This is optional. It helps us understand the scope you have in mind.</p>
             <div className="enquiry-budget-fields">
               <label className="enquiry-field">
                 <span>Currency</span>
-                <input autoFocus value={enquiry.budgetCurrency} onChange={(event) => update("budgetCurrency", event.target.value.toUpperCase())} placeholder="e.g. USD, ZAR, GBP" maxLength={8} />
+                <input autoFocus value={enquiry.budgetCurrency} onChange={(event) => update("budgetCurrency", event.target.value.toUpperCase())} placeholder="USD, ZAR, GBP" maxLength={8} />
               </label>
               <label className="enquiry-field">
                 <span>Approximate budget</span>
@@ -190,8 +192,8 @@ export function ProjectEnquiryForm({ initialProject = "" }: { initialProject?: s
 
         {step === 5 && (
           <>
-            <h3>How can the studio reach you?</h3>
-            <p>Share your details and Jabez can follow up about the project.</p>
+            <h3>How can we reach you?</h3>
+            <p>Share your details and the studio will follow up about your enquiry.</p>
             <div className="enquiry-contact-fields">
               <label className="enquiry-field">
                 <span>Full name</span>
@@ -220,7 +222,7 @@ export function ProjectEnquiryForm({ initialProject = "" }: { initialProject?: s
           <ButtonWithIcon label="Submit enquiry" className="enquiry-next" disabled={!canContinue} onClick={submitEnquiry} />
         )}
       </div>
-      <p className="enquiry-privacy-note">Your project details are only used to respond to this enquiry.</p>
+      <p className="enquiry-privacy-note">Your details are used only to respond to this project enquiry.</p>
     </section>
   );
 }

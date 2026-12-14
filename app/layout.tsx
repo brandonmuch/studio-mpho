@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import { Cormorant_Garamond, Manrope } from "next/font/google";
 import "./globals.css";
+import "./studio-mpho.css";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 
@@ -27,21 +28,21 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   title: { default: "Studio Mpho", template: "%s | Studio Mpho" },
-  description: "Interior design shaped around the way you live. Studio Mpho, Harare, Zimbabwe.",
+  description: "Luxury residential and commercial interior design in Harare, Zimbabwe. Thoughtful spaces, considered materials and a distinctive sense of place.",
   appleWebApp: { capable: true, statusBarStyle: "black-translucent", title: "Studio Mpho" },
   openGraph: {
     type: "website",
     locale: "en_ZW",
     siteName: "Studio Mpho",
-    title: "Studio Mpho",
-    description: "Interior design shaped around the way you live.",
+    title: "Studio Mpho | Interior Design",
+    description: "Luxury residential and commercial interior design in Harare, Zimbabwe.",
     url: "/",
-    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Studio Mpho, interior design in Harare, Zimbabwe." }],
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Studio Mpho, residential and commercial interior design in Harare, Zimbabwe." }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Studio Mpho",
-    description: "Interior design shaped around the way you live.",
+    title: "Studio Mpho | Interior Design",
+    description: "Luxury residential and commercial interior design in Harare, Zimbabwe.",
     images: ["/opengraph-image"],
   },
 };

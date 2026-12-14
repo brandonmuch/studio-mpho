@@ -5,7 +5,7 @@ import { projects } from "@/lib/projects";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Tell Studio Mpho about your space and the project you have in mind."
+  description: "Begin a residential or commercial interior design enquiry with Studio Mpho in Harare."
 };
 
 interface ContactPageProps {
@@ -14,56 +14,41 @@ interface ContactPageProps {
 
 export default async function ContactPage({ searchParams }: ContactPageProps) {
   const { project: projectSlug } = await searchParams;
-  const project = projects.find((item) => item.slug === projectSlug);
+  const direction = projects.find((item) => item.slug === projectSlug);
 
   return (
     <main className="inner-page contact-page">
       <section className="inner-page-heading section-shell">
-        <h1>Let's talk about your space.</h1>
+        <h1>Every considered space begins with a conversation.</h1>
         <div className="inner-page-intro">
-          <p>Tell us what you are planning, where the project is located and the budget you have in mind. A considered brief is the first step towards a considered space.</p>
+          <p>Tell us a little about the property, what you have in mind and what you would like the space to become. We welcome residential and commercial enquiries in Harare and beyond.</p>
         </div>
       </section>
 
       <section className="contact-bento section-shell" aria-label="Contact Studio Mpho">
         <div className="contact-visual-grid">
           <article className="contact-visual-card contact-visual-main">
-            <Image
-              src="/stitch/the_creative_workspace.jpg"
-              alt="A considered creative workspace with natural materials"
-              fill
-              priority
-              sizes="(max-width: 850px) 100vw, 38vw"
-            />
+            <Image src="/stitch/contact-interior.jpg" alt="A warmly layered luxury interior concept with sculptural furniture and natural materials" fill priority sizes="(max-width: 850px) 100vw, 38vw" />
             <div className="contact-visual-overlay" />
             <div className="contact-visual-copy">
-              <h2>Good spaces begin with good conversations.</h2>
+              <h2>Tell us what you want your space to feel like.</h2>
             </div>
           </article>
           <article className="contact-visual-card">
-            <Image
-              src="/stitch/the_dressing_suite.jpg"
-              alt="Bespoke timber joinery and a considered dressing space"
-              fill
-              sizes="(max-width: 850px) 50vw, 19vw"
-            />
+            <Image src="/stitch/contact-materials.jpg" alt="A tactile selection of interior material samples" fill sizes="(max-width: 850px) 50vw, 19vw" />
             <div className="contact-visual-overlay" />
           </article>
           <article className="contact-visual-card">
-            <Image
-              src="/stitch/the_oxblood_residence.jpg"
-              alt="Warm stone and deep oxblood interior finishes"
-              fill
-              sizes="(max-width: 850px) 50vw, 19vw"
-            />
+            <Image src="/stitch/contact-detail.jpg" alt="A close-up of refined joinery and natural stone detailing" fill sizes="(max-width: 850px) 50vw, 19vw" />
             <div className="contact-visual-overlay" />
           </article>
         </div>
 
         <div className="contact-form-panel">
-          <ProjectEnquiryForm initialProject={project?.title ?? ""} />
+          <ProjectEnquiryForm initialProject={direction?.title ?? ""} />
         </div>
       </section>
+      <p className="contact-location section-shell">Studio Mpho · Harare, Zimbabwe</p>
     </main>
   );
 }

@@ -1,103 +1,84 @@
 import type { Metadata } from "next";
-import { AnimatedList, type AnimatedListItem } from "@/components/ui/animated-list";
+import Image from "next/image";
+import Link from "next/link";
 import ButtonWithIcon from "@/components/ui/button-witn-icon";
 
 export const metadata: Metadata = {
   title: "Services",
-  description: "Interior design, spatial planning, material selection and renovation detailing from Studio Mpho."
+  description: "Residential and commercial interior design services from Studio Mpho in Harare, Zimbabwe."
 };
 
-const serviceItems: AnimatedListItem[] = [
-  {
-    id: "interior-design",
-    title: "Interior design",
-    description: "A cohesive direction for colour, atmosphere, furniture and finishes.",
-    image: "/stitch/the_walnut_residence.jpg",
-    imageAlt: "A warm walnut living room with layered natural textures"
-  },
-  {
-    id: "spatial-planning",
-    title: "Spatial planning",
-    description: "Balanced layouts, clear circulation and thoughtful room relationships.",
-    image: "/stitch/the_residential_courtyard.jpg",
-    imageAlt: "A considered residential courtyard"
-  },
-  {
-    id: "material-selection",
-    title: "Material selection",
-    description: "A tactile palette of stone, timber, textiles and considered finishes.",
-    image: "/stitch/the_oxblood_residence.jpg",
-    imageAlt: "An oxblood and stone interior material palette"
-  },
-  {
-    id: "renovations-detailing",
-    title: "Renovations and detailing",
-    description: "Joinery, finishing details and material transitions that complete a space.",
-    image: "/stitch/the_dressing_suite.jpg",
-    imageAlt: "A bespoke dressing suite with tailored joinery"
-  },
-  {
-    id: "furniture-finishes",
-    title: "Furniture and finishes",
-    description: "Furniture scale, upholstery and finish choices considered together.",
-    image: "/stitch/the_curated_lounge.jpg",
-    imageAlt: "A curated lounge with tactile upholstery and walnut"
-  },
-  {
-    id: "room-flow",
-    title: "Room flow",
-    description: "Clear circulation and practical relationships between adjoining spaces.",
-    image: "/stitch/the_entrance_hall.jpg",
-    imageAlt: "A considered architectural entrance hall"
-  },
-  {
-    id: "colour-texture",
-    title: "Colour and texture",
-    description: "A balanced mix of surface, tone and tactile detail.",
-    image: "/stitch/the_material_library.jpg",
-    imageAlt: "A curated interior material library"
-  },
-  {
-    id: "joinery-details",
-    title: "Joinery details",
-    description: "Thoughtful cabinetry, transitions and finishing details.",
-    image: "/stitch/bespoke_architectural_joinery.jpg",
-    imageAlt: "Bespoke architectural joinery"
-  }
+const residentialServices = [
+  ["Interior concepts", "A clear design direction for atmosphere, colour, finishes and the overall character of your home."],
+  ["Space planning", "Layouts that make considered use of the space, improve flow and support everyday living."],
+  ["Materials and finishes", "A cohesive selection of surfaces, textures and details that give each room its depth."],
+  ["Furniture and lighting direction", "Furniture, lighting and accessories considered in relation to scale, comfort and mood."],
+];
+
+const commercialServices = [
+  ["Workplace interiors", "Environments that balance focus, collaboration, comfort and a clear sense of identity."],
+  ["Retail and client-facing spaces", "A considered customer experience shaped through layout, material and atmosphere."],
+  ["Hospitality interiors", "Welcoming spaces with a distinctive point of view and a thoughtful sense of arrival."],
+  ["Interior refresh and renovation concepts", "A new direction for existing spaces through planning, finishes, lighting and furnishing."],
 ];
 
 export default function ServicesPage() {
   return (
     <main className="inner-page services-page">
-      <section className="inner-page-heading section-shell services-page-heading">
-        <h1>Services.</h1>
+      <section className="inner-page-heading section-shell">
+        <h1>Interiors, considered from every angle.</h1>
         <div className="inner-page-intro">
-          <p>From spatial planning to the final material choices, every part of the process contributes to a cohesive interior.</p>
+          <p>Studio Mpho works across residential and commercial interiors, bringing clarity to the brief and cohesion to the details.</p>
         </div>
       </section>
 
-      <section className="services-bento section-shell" aria-label="Studio Mpho interior design services">
-        <AnimatedList
-          items={serviceItems}
-          initialCount={4}
-          maxItems={4}
-          interval={7600}
-          height="auto"
-          gap={16}
-          duration={0.42}
-          pauseOnHover
-          radius={18}
-          intro
-          accentColor="#896b4a"
-          cardColor="#1a1a1a"
-          theme="dark"
-          className="services-feed-list"
-        />
+      <section id="residential" className="service-sector section-shell">
+        <div className="service-sector-image">
+          <Image src="/stitch/home-residential.jpg" alt="Residential interior concept with warm timber, natural stone and layered textiles" fill sizes="(max-width: 760px) 100vw, 52vw" />
+        </div>
+        <div className="service-sector-copy">
+          <h2>Residential interiors</h2>
+          <p className="service-sector-lead">A home should feel unmistakably yours.</p>
+          <p>From a single room to a more considered whole-home direction, we shape spaces around the people who live in them. The aim is a home that feels natural to move through, comfortable to inhabit and quietly distinctive.</p>
+          <div className="service-list">
+            {residentialServices.map(([title, description]) => (
+              <article key={title}><h3>{title}</h3><p>{description}</p></article>
+            ))}
+          </div>
+          <Link href="/contact" className="text-link">Discuss a residential project</Link>
+        </div>
+      </section>
+
+      <section id="commercial" className="service-sector service-sector-reverse section-shell">
+        <div className="service-sector-image">
+          <Image src="/stitch/home-commercial.jpg" alt="Commercial interior concept with architectural lighting and tailored furnishings" fill sizes="(max-width: 760px) 100vw, 52vw" />
+        </div>
+        <div className="service-sector-copy">
+          <h2>Commercial interiors</h2>
+          <p className="service-sector-lead">A space speaks before a word is said.</p>
+          <p>For businesses, the interior is part of the experience. We consider how a space welcomes people, supports its purpose and expresses the character of the brand or organisation within it.</p>
+          <div className="service-list">
+            {commercialServices.map(([title, description]) => (
+              <article key={title}><h3>{title}</h3><p>{description}</p></article>
+            ))}
+          </div>
+          <Link href="/contact" className="text-link">Discuss a commercial project</Link>
+        </div>
+      </section>
+
+      <section className="service-process section-shell">
+        <div>
+          <h2>Good design starts with a good brief.</h2>
+          <p>Every commission is different. The scope, deliverables and level of design support are shaped around the property, its purpose and what you need from the studio.</p>
+        </div>
+        <div className="service-process-image">
+          <Image src="/stitch/materials-still-life.jpg" alt="Material samples arranged for an interior design concept" fill sizes="(max-width: 760px) 100vw, 42vw" />
+        </div>
       </section>
 
       <section className="inner-page-cta section-shell">
-        <h2>Have a space in mind?</h2>
-        <ButtonWithIcon href="/contact" label="Let's Collaborate" />
+        <h2>Tell us what you are imagining.</h2>
+        <ButtonWithIcon href="/contact" label="Start a conversation" />
       </section>
     </main>
   );
