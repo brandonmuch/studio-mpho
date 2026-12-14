@@ -2076,3 +2076,63 @@ body :is(h1, h2, h3, h4, h5, h6, p, span, small, strong, em, label, li, a, block
 .home-closing-content .studio-cta:hover {
   background: #ffe6a7 !important;
 }
+
+
+/* Warm-gold CTA contrast: any button using the light gold fill has black lettering,
+   including nested label spans and keyboard/focus states. Keep the light fill on hover
+   so black text never sits on a dark surface. */
+:is(
+  .mpho-glow-button,
+  .studio-cta,
+  .tw-shutter-hero__cta,
+  .button-with-icon,
+  .service-capability-cta,
+  .enquiry-back,
+  .enquiry-next,
+  #studio-mpho-mobile-menu .mobile-menu-cta
+),
+:is(
+  .mpho-glow-button,
+  .studio-cta,
+  .tw-shutter-hero__cta,
+  .button-with-icon,
+  .service-capability-cta,
+  .enquiry-back,
+  .enquiry-next,
+  #studio-mpho-mobile-menu .mobile-menu-cta
+) * {
+  color: #000000 !important;
+}
+:is(
+  .mpho-glow-button,
+  .studio-cta,
+  .tw-shutter-hero__cta,
+  .button-with-icon,
+  .service-capability-cta,
+  .enquiry-back,
+  .enquiry-next,
+  #studio-mpho-mobile-menu .mobile-menu-cta
+):hover,
+:is(
+  .mpho-glow-button,
+  .studio-cta,
+  .tw-shutter-hero__cta,
+  .button-with-icon,
+  .service-capability-cta,
+  .enquiry-back,
+  .enquiry-next,
+  #studio-mpho-mobile-menu .mobile-menu-cta
+):hover * {
+  background-color: #f1d28b !important;
+  color: #000000 !important;
+}
+:is(a, button, [role="button"])[style*="#F1D28B"],
+:is(a, button, [role="button"])[style*="#f1d28b"],
+:is(a, button, [role="button"])[style*="241, 210, 139"],
+:is(a, button, [role="button"])[style*="241,210,139"],
+:is(a, button, [role="button"])[style*="#F1D28B"] *,
+:is(a, button, [role="button"])[style*="#f1d28b"] *,
+:is(a, button, [role="button"])[style*="241, 210, 139"] *,
+:is(a, button, [role="button"])[style*="241,210,139"] * {
+  color: #000000 !important;
+}
