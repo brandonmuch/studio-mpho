@@ -1550,8 +1550,8 @@ main.inner-page :is(a, button, [tabindex], input, textarea, select):focus-visibl
   max-width: 54ch;
   margin: 0;
   color: #ffffff !important;
-  font-size: 12px;
-  line-height: 1.65 !important;
+  font-size: 13px;
+  line-height: 1.7 !important;
 }
 .services-page .service-capability-cta {
   margin-top: auto;
@@ -1663,4 +1663,11 @@ main.inner-page :is(a, button, [tabindex], input, textarea, select):focus-visibl
 #studio-mpho-mobile-menu .mobile-menu-cta {
   border: 0 !important;
   box-shadow: 0 0 14px rgba(187,149,87,.12) !important;
+}
+
+
+/* Primary copy stays true white; only the deliberately warm card labels use apricot. */
+main.home-page p:not(.rmc-syn),
+main.inner-page p:not(.rmc-syn):not(.service-sector-lead):not(.services-concept-note):not(.services-morph-hint) {
+  color: #ffffff !important;
 }
