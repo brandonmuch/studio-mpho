@@ -2391,3 +2391,23 @@ main.inner-page p:not(.enquiry-step-label):not(.enquiry-step-count):not(.enquiry
     font-size: clamp(32px, 9vw, 42px) !important;
   }
 }
+
+
+/* The homepage studio introduction is the only section with a solid black background. */
+.home-page > .home-introduction {
+  background: #000000 !important;
+  color: #ffffff !important;
+}
+
+/* Sitewide orphan control: balance headings and use improved paragraph wrapping. */
+body {
+  text-wrap: pretty;
+}
+body :is(h1, h2, h3, h4, h5, h6) {
+  text-wrap: balance !important;
+}
+body :is(p, li, blockquote, figcaption, dt, dd, summary) {
+  text-wrap: pretty !important;
+  widows: 2;
+  orphans: 2;
+}
