@@ -1,0 +1,44 @@
+import type { Metadata, Viewport } from "next";
+import type { ReactNode } from "react";
+import { Manrope } from "next/font/google";
+import "./globals.css";
+import { SiteHeader } from "@/components/site-header";
+import { SiteFooter } from "@/components/site-footer";
+
+const manrope = Manrope({
+  subsets: ["latin"],
+  variable: "--font-manrope",
+  display: "swap",
+});
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+  themeColor: "#000000",
+};
+
+export const metadata: Metadata = {
+  title: { default: "Studio Mpho", template: "%s | Studio Mpho" },
+  description: "Interior design shaped around the way you live. Studio Mpho, Harare, Zimbabwe.",
+  appleWebApp: { capable: true, statusBarStyle: "black-translucent", title: "Studio Mpho" },
+  openGraph: {
+    type: "website",
+    locale: "en_ZW",
+    siteName: "Studio Mpho",
+    title: "Studio Mpho",
+    description: "Interior design shaped around the way you live.",
+    url: "/",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Studio Mpho, interior design in Harare, Zimbabwe." }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Studio Mpho",
+    description: "Interior design shaped around the way you live.",
+    images: ["/opengraph-image"],
+  },
+};
+
+export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {
+  return <html lang="en"><body className={manrope.variable}><SiteHeader />{children}<SiteFooter /></body></html>;
+}
