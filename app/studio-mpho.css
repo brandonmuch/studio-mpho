@@ -1905,3 +1905,12 @@ main.inner-page :is(h1, h2),
     max-width: 24ch;
   }
 }
+
+
+/* White text links on the wine-red material feature. */
+.home-material-story .text-link,
+.home-material-story .text-link:hover,
+.home-material-story .text-link:focus-visible {
+  color: #ffffff !important;
+  text-decoration-color: #ffffff !important;
+}
