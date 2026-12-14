@@ -1757,17 +1757,9 @@ body,h1,h2,h3,h4,p,a,button{font-family:var(--font-manrope),Arial,Helvetica,sans
 }
 
 
-/* Burgundy icon button: the circle travels across the label on hover. */
-.button-with-icon { min-height: 48px; box-shadow: none; text-decoration: none; }
-.button-with-icon:focus-visible { outline: 2px solid #ffffff; outline-offset: 4px; }
-.button-with-icon__icon { flex: 0 0 40px; }
+.button-with-icon { min-height: 48px; text-decoration: none; }
 .footer-brand { display: inline-flex; align-items: center; width: min(178px, 42vw); line-height: 0; }
 .footer-brand img { display: block; width: 100%; height: auto; max-height: 62px; object-fit: contain; object-position: left center; }
-@media (prefers-reduced-motion: reduce) {
-  .button-with-icon, .button-with-icon__label, .button-with-icon__icon { transition: none !important; }
-  .button-with-icon:hover { padding-inline-start: 1.5rem; padding-inline-end: 3.5rem; }
-  .button-with-icon:hover .button-with-icon__icon { right: .25rem; transform: none; }
-}
 
 
 /* Give the mobile homepage title more room below the centred logo and glass fade. */
@@ -2054,24 +2046,7 @@ footer.site-footer .footer-inner {
 }
 
 
-/* Button arrow medallion: white circle with a crisp black arrow. */
-body .button-with-icon__icon {
-  z-index: 20 !important;
-  display: flex !important;
-  width: 40px !important;
-  height: 40px !important;
-  align-items: center !important;
-  justify-content: center !important;
-  border-radius: 9999px !important;
-  border: 1px solid rgba(0, 0, 0, .08) !important;
-  background: #ffffff !important;
-  color: #000000 !important;
-}
-body .button-with-icon__icon svg,
-body .button-with-icon__icon svg path {
-  color: #000000 !important;
-  stroke: #000000 !important;
-}
+/* Legacy arrow-medallion rules removed; primary actions use the Studio Mpho glow treatment. */
 
 
 /* Phone-only header: compact logo left, portfolio-style menu control right. */
