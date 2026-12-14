@@ -7,7 +7,19 @@ export const metadata: Metadata = {
   description: "Begin a residential or commercial interior design enquiry with Studio Mpho in Harare."
 };
 
-export default function ContactPage() {
+interface ContactPageProps {
+  searchParams: Promise<{ service?: string }>;
+}
+
+const serviceTypes: Record<string, string> = {
+  residential: "Residential interior",
+  commercial: "Commercial interior",
+};
+
+export default async function ContactPage({ searchParams }: ContactPageProps) {
+  const { service } = await searchParams;
+  const initialProjectType = service ? serviceTypes[service] ?? "" : "";
+
   return (
     <main className="inner-page contact-page">
       <section className="inner-page-heading section-shell">
@@ -37,7 +49,7 @@ export default function ContactPage() {
         </div>
 
         <div className="contact-form-panel">
-          <ProjectEnquiryForm />
+          <ProjectEnquiryForm initialProjectType={initialProjectType} />
         </div>
       </section>
       <p className="contact-location section-shell">Studio Mpho · Harare, Zimbabwe</p>

@@ -1,29 +1,11 @@
-# Studio Mpho | Stitch image guide
+# Studio Mpho Stitch image guide
 
-Save each generated image in this folder using the exact filename below.
+Generate each image as a separate, clean photographic asset. Use the exact filename in `public/stitch/`.
 
-## Visual direction
+The shared visual direction: premium contemporary interior design editorial photography. Authentic architectural proportions, material realism, exquisite craftsmanship, restrained sculptural furniture, warm directional light, quiet shadow, rich tactile surfaces and natural tonal variation. Use an earthy palette of espresso timber, smoked oak, honed limestone, travertine, dark marble, bronze, brushed metal, linen, wool, leather, plaster and deep charcoal. Images should feel art-directed and lived-in, never like a generic property listing or furniture catalogue.
 
-Premium, tactile, architectural and understated. Build a consistent visual language around deep timber, expressive natural stone, brushed and aged metals, textured plaster, linen, wool, leather, glass and layered warm light. Use sculptural furniture and considered negative space. Images should feel like art direction for a luxury interiors editorial, not generic property listings.
+Keep people out of frame. No text, typography, watermarks, logos, borders, collages, fake brand marks or visible AI artefacts. Avoid excessive gold, glossy showroom finishes, over-decoration, artificial CGI sheen, fisheye distortion and impossible architecture. Use a cinematic but believable lens and straight vertical architectural lines. Aim for photoreal editorial imagery with controlled highlights and true-to-life texture.
 
-Use photorealistic materials, believable architectural proportions, natural material imperfections and intentional light. Avoid glossy CGI appearance, excessive beige styling, obvious AI artefacts, text, typography, logos, watermarks and identifiable people. Keep verticals straight and camera angles architectural. Mix wide room views with close material details.
+Generate wide landscape crops (16:9 or 3:2) for hero and full-width use, and compositions that can crop cleanly to 4:5 for smaller cards. Keep the important subject away from extreme edges.
 
-These images are editorial visual references for the website. They must not be captioned or presented as completed Studio Mpho commissions.
-
-## Images and filenames
-
-- `home-hero.jpg`: full-bleed wide hero, cinematic residential interior, dramatic but legible left-side negative space for white headline.
-- `home-residential.jpg`: residential interiors image, wide landscape, intimate and richly textured.
-- `home-commercial.jpg`: commercial interior, sophisticated workplace or hospitality reception, clearly different from the residential image.
-- `materials-still-life.jpg`: close editorial still life of stone, timber, metal and textile samples.
-- `home-closing-detail.jpg`: atmospheric close-up of architectural joinery, stone and warm light.
-- `about-material-studio.jpg`: wide design-studio still life with material library, drawings, books and worktable, no people.
-- `about-material-detail.jpg`: macro composition of stone grain, timber and woven textile.
-- `approach-material-studio.jpg`: materials arranged with a floor plan and physical samples, editorial overhead or three-quarter angle.
-- `approach-lighting-detail.jpg`: warm light grazing textured plaster, stone or timber with a refined architectural detail.
-- `approach-spatial-plan.jpg`: architectural floor plan, tracing paper, material samples and a scale model detail.
-- `contact-interior.jpg`: welcoming, quietly luxurious interior, room for subtle image overlay and white text.
-- `contact-materials.jpg`: tactile materials close-up.
-- `contact-detail.jpg`: refined joinery, stone edge or lighting detail.
-
-Generate images as separate assets rather than a collage. Export at a high resolution, preferably 2400px wide or more for wide images.
+All rooms are illustrative atmosphere and design references. Do not depict or imply a completed client project.

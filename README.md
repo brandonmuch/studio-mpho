@@ -46,8 +46,16 @@ Add Stitch-generated JPG files to `public/stitch/` using these exact filenames:
 - `contact-interior.jpg`
 - `contact-materials.jpg`
 - `contact-detail.jpg`
+- `service-residential-bedroom.jpg`
+- `service-residential-kitchen.jpg`
+- `service-residential-detail.jpg`
+- `service-commercial-workplace.jpg`
+- `service-commercial-hospitality.jpg`
+- `service-commercial-retail.jpg`
 
 Use imagery as editorial material and atmosphere, not as a depiction of completed Studio Mpho client commissions. Avoid text, logos, watermarks and identifiable people.
+
+A more detailed visual direction is in `public/stitch/IMAGE-GUIDE.md`.
 
 ## Enquiry form
 

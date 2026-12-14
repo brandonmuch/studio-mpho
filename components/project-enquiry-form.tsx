@@ -45,9 +45,9 @@ const emptyEnquiry: Enquiry = {
   phone: "",
 };
 
-export function ProjectEnquiryForm() {
+export function ProjectEnquiryForm({ initialProject = "", initialProjectType = "" }: { initialProject?: string; initialProjectType?: string }) {
   const [step, setStep] = useState(0);
-  const [enquiry, setEnquiry] = useState<Enquiry>(emptyEnquiry);
+  const [enquiry, setEnquiry] = useState<Enquiry>(() => ({ ...emptyEnquiry, projectType: initialProjectType }));
   const [notice, setNotice] = useState("");
   const [submitted, setSubmitted] = useState(false);
 
@@ -78,6 +78,7 @@ export function ProjectEnquiryForm() {
       ? enquiry.budgetCurrency + " " + enquiry.budgetAmount
       : "Not shared";
     const lines = [
+      initialProject ? "Design direction: " + initialProject : "Design direction: Not specified",
       "Project type: " + enquiry.projectType,
       "Location: " + enquiry.location,
       "Project brief: " + enquiry.brief,
@@ -112,6 +113,11 @@ export function ProjectEnquiryForm() {
         </div>
         <span className="enquiry-step-count">{Math.round(progress)}%</span>
       </div>
+      {initialProject && (
+        <p className="enquiry-project-context">
+          Inspired by <strong>{initialProject}</strong>
+        </p>
+      )}
       <div className="enquiry-progress" role="progressbar" aria-label="Enquiry completion" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(progress)}>
         <span style={{ width: progress + "%" }} />
       </div>

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import ButtonWithIcon from "@/components/ui/button-witn-icon";
+import ServicesMorphCards from "@/components/services-morph-cards";
 
 export const metadata: Metadata = {
   title: "Services",
@@ -12,15 +13,28 @@ const residentialServices = [
   ["Interior concepts", "A clear design direction for atmosphere, colour, finishes and the overall character of your home."],
   ["Space planning", "Layouts that make considered use of the space, improve flow and support everyday living."],
   ["Materials and finishes", "A cohesive selection of surfaces, textures and details that give each room its depth."],
-  ["Furniture and lighting direction", "Furniture, lighting and accessories considered in relation to scale, comfort and mood."],
+  ["Furniture and lighting", "Furniture, lighting and accessories considered in relation to scale, comfort and mood."],
 ];
 
 const commercialServices = [
   ["Workplace interiors", "Environments that balance focus, collaboration, comfort and a clear sense of identity."],
   ["Retail and client-facing spaces", "A considered customer experience shaped through layout, material and atmosphere."],
   ["Hospitality interiors", "Welcoming spaces with a distinctive point of view and a thoughtful sense of arrival."],
-  ["Interior refresh and renovation concepts", "A new direction for existing spaces through planning, finishes, lighting and furnishing."],
+  ["Interior refresh and renovation", "A new direction for existing spaces through planning, finishes, lighting and furnishing."],
 ];
+
+function ServiceList({ items }: { items: string[][] }) {
+  return (
+    <div className="service-list">
+      {items.map(([title, description]) => (
+        <article key={title}>
+          <h3>{title}</h3>
+          <p>{description}</p>
+        </article>
+      ))}
+    </div>
+  );
+}
 
 export default function ServicesPage() {
   return (
@@ -32,47 +46,46 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      <section id="residential" className="service-sector section-shell">
-        <div className="service-sector-image">
-          <Image src="/stitch/home-residential.jpg" alt="Residential interior concept with warm timber, natural stone and layered textiles" fill sizes="(max-width: 760px) 100vw, 52vw" />
+      <section className="services-feature section-shell" aria-label="Residential and commercial interior design">
+        <div className="services-feature-heading">
+          <h2>Two different settings. One considered approach.</h2>
+          <p>Explore the services, the thinking and the detail behind each kind of space.</p>
         </div>
-        <div className="service-sector-copy">
-          <h2>Residential interiors</h2>
-          <p className="service-sector-lead">A home should feel unmistakably yours.</p>
-          <p>From a single room to a more considered whole-home direction, we shape spaces around the people who live in them. The aim is a home that feels natural to move through, comfortable to inhabit and quietly distinctive.</p>
-          <div className="service-list">
-            {residentialServices.map(([title, description]) => (
-              <article key={title}><h3>{title}</h3><p>{description}</p></article>
-            ))}
-          </div>
-          <Link href="/contact" className="text-link">Discuss a residential project</Link>
-        </div>
+        <ServicesMorphCards />
+        <p className="services-concept-note">The imagery shown is illustrative and communicates material and atmosphere direction. It is not presented as completed client work.</p>
       </section>
 
-      <section id="commercial" className="service-sector service-sector-reverse section-shell">
-        <div className="service-sector-image">
-          <Image src="/stitch/home-commercial.jpg" alt="Commercial interior concept with architectural lighting and tailored furnishings" fill sizes="(max-width: 760px) 100vw, 52vw" />
+      <section className="service-capabilities section-shell">
+        <div className="services-feature-heading">
+          <h2>What the work can include.</h2>
+          <p>The scope is shaped around the property, the brief and the level of design support required.</p>
         </div>
-        <div className="service-sector-copy">
-          <h2>Commercial interiors</h2>
-          <p className="service-sector-lead">A space speaks before a word is said.</p>
-          <p>For businesses, the interior is part of the experience. We consider how a space welcomes people, supports its purpose and expresses the character of the brand or organisation within it.</p>
-          <div className="service-list">
-            {commercialServices.map(([title, description]) => (
-              <article key={title}><h3>{title}</h3><p>{description}</p></article>
-            ))}
-          </div>
-          <Link href="/contact" className="text-link">Discuss a commercial project</Link>
+        <div className="service-capability-columns">
+          <article id="residential">
+            <h3>Residential interiors</h3>
+            <p className="service-sector-lead">A home should feel unmistakably yours.</p>
+            <p>From a single room to a more considered whole-home direction, we shape spaces around the people who live in them. The aim is a home that feels natural to move through, comfortable to inhabit and quietly distinctive.</p>
+            <ServiceList items={residentialServices} />
+            <Link href="/contact?service=residential" className="text-link">Discuss a residential project</Link>
+          </article>
+          <article id="commercial">
+            <h3>Commercial interiors</h3>
+            <p className="service-sector-lead">A space speaks before a word is said.</p>
+            <p>For businesses, the interior is part of the experience. We consider how a space welcomes people, supports its purpose and expresses the character of the brand or organisation within it.</p>
+            <ServiceList items={commercialServices} />
+            <Link href="/contact?service=commercial" className="text-link">Discuss a commercial project</Link>
+          </article>
         </div>
       </section>
 
       <section className="service-process section-shell">
         <div>
           <h2>Good design starts with a good brief.</h2>
-          <p>Every commission is different. The scope, deliverables and level of design support are shaped around the property, its purpose and what you need from the studio.</p>
+          <p>Every commission is different. The scope, deliverables and level of design support are shaped around the property, its purpose and what you need from the studio. We begin by understanding the space, then agree on the appropriate next steps.</p>
+          <Link href="/approach" className="text-link">Understand our approach</Link>
         </div>
         <div className="service-process-image">
-          <Image src="/stitch/materials-still-life.jpg" alt="Material samples arranged for an interior design concept" fill sizes="(max-width: 760px) 100vw, 42vw" />
+          <Image src="/stitch/materials-still-life.jpg" alt="A curated arrangement of stone, timber, metal and fabric samples" fill sizes="(max-width: 760px) 100vw, 42vw" />
         </div>
       </section>
 
