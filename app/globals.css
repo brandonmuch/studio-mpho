@@ -3052,3 +3052,58 @@ body .button-primary * {
     z-index: 10001 !important;
   }
 }
+
+
+/* Tycoon Wisdom slat-shutter hero, adapted for Studio Mpho. */
+.tw-shutter-hero {
+  position: relative;
+  display: block;
+  width: 100%;
+  min-height: 100svh;
+  margin: 0 !important;
+  padding: 0 !important;
+  isolation: isolate;
+  background: #11100e;
+}
+.tw-shutter-hero > .sticky {
+  top: 0;
+  height: 100svh;
+}
+.tw-shutter-hero h1 {
+  font-family: var(--font-cormorant), Georgia, serif !important;
+  font-style: normal !important;
+  font-weight: 400;
+  letter-spacing: -.035em;
+}
+.tw-shutter-hero__cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  margin-top: 24px;
+  padding: 0 22px;
+  border: 1px solid rgba(255,255,255,.76);
+  border-radius: 8px;
+  background: #4D2108;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .01em;
+  text-decoration: none;
+  transition: background .2s ease, color .2s ease, transform .2s ease;
+}
+.tw-shutter-hero__cta:hover {
+  transform: translateY(-2px);
+  border-color: #381806;
+  background: #381806;
+  color: #ffffff;
+}
+@media (max-width: 767px) {
+  .tw-shutter-hero__cta {
+    min-height: 46px;
+    margin-top: 18px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tw-shutter-hero__cta { transition: none; }
+}

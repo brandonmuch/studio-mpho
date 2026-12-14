@@ -1,12 +1,9 @@
-"use client";
-
-import { HeroCarousel } from "@/components/ui/hero-carousel";
-import { heroItems } from "@/lib/projects";
+import Hero from "@/components/sections/Hero";
 
 export default function HomePage() {
   return (
     <main className="home-page">
-      <HeroCarousel items={heroItems} defaultIndex={0} />
+      <Hero />
     </main>
   );
 }
