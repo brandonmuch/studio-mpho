@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 
 const footerLinks = [
   { label: "Home", href: "/" },
-  { label: "Design directions", href: "/projects" },
+  { label: "Approach", href: "/approach" },
   { label: "Services", href: "/services" },
   { label: "About", href: "/about" },
   { label: "Contact", href: "/contact" },

@@ -9,7 +9,7 @@ import { NavBar, type NavItem } from "@/components/ui/tubelight-navbar";
 
 const navItems: NavItem[] = [
   { name: "Home", url: "/", icon: House },
-  { name: "Design Directions", url: "/projects", icon: Layers3 },
+  { name: "Approach", url: "/approach", icon: Layers3 },
   { name: "Services", url: "/services", icon: Sparkles },
   { name: "About", url: "/about", icon: Info },
   { name: "Contact", url: "/contact", icon: Mail },
@@ -84,7 +84,7 @@ export function SiteHeader() {
               </div>
               <nav className="mobile-menu-links" aria-label="Main navigation">
                 {navItems.map((item) => {
-                  const active = pathname === item.url || (item.url === "/projects" && pathname.startsWith("/projects/"));
+                  const active = pathname === item.url || (item.url === "/approach" && pathname.startsWith("/approach/"));
                   return (
                     <Link href={item.url} key={item.url} onClick={closeMenu} aria-current={active ? "page" : undefined}>
                       {item.name}

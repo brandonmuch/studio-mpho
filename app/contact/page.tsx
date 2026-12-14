@@ -1,34 +1,26 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { ProjectEnquiryForm } from "@/components/project-enquiry-form";
-import { projects } from "@/lib/projects";
 
 export const metadata: Metadata = {
   title: "Contact",
   description: "Begin a residential or commercial interior design enquiry with Studio Mpho in Harare."
 };
 
-interface ContactPageProps {
-  searchParams: Promise<{ project?: string }>;
-}
-
-export default async function ContactPage({ searchParams }: ContactPageProps) {
-  const { project: projectSlug } = await searchParams;
-  const direction = projects.find((item) => item.slug === projectSlug);
-
+export default function ContactPage() {
   return (
     <main className="inner-page contact-page">
       <section className="inner-page-heading section-shell">
         <h1>Every considered space begins with a conversation.</h1>
         <div className="inner-page-intro">
-          <p>Tell us a little about the property, what you have in mind and what you would like the space to become. We welcome residential and commercial enquiries in Harare and beyond.</p>
+          <p>Tell us a little about the property, what you have in mind and what you would like the space to become. We welcome residential and commercial enquiries in Harare.</p>
         </div>
       </section>
 
       <section className="contact-bento section-shell" aria-label="Contact Studio Mpho">
         <div className="contact-visual-grid">
           <article className="contact-visual-card contact-visual-main">
-            <Image src="/stitch/contact-interior.jpg" alt="A warmly layered luxury interior concept with sculptural furniture and natural materials" fill priority sizes="(max-width: 850px) 100vw, 38vw" />
+            <Image src="/stitch/contact-interior.jpg" alt="A warmly layered interior with sculptural furniture and natural materials" fill priority sizes="(max-width: 850px) 100vw, 38vw" />
             <div className="contact-visual-overlay" />
             <div className="contact-visual-copy">
               <h2>Tell us what you want your space to feel like.</h2>
@@ -45,7 +37,7 @@ export default async function ContactPage({ searchParams }: ContactPageProps) {
         </div>
 
         <div className="contact-form-panel">
-          <ProjectEnquiryForm initialProject={direction?.title ?? ""} />
+          <ProjectEnquiryForm />
         </div>
       </section>
       <p className="contact-location section-shell">Studio Mpho · Harare, Zimbabwe</p>

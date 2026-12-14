@@ -54,7 +54,7 @@ export default function HomePage() {
           <div>
             <h2>A considered mix of material, light and form.</h2>
             <p>Stone with a natural edge. Timber with visible grain. Textiles that invite touch. Light that brings a surface to life. The details are what give an interior its depth and individuality.</p>
-            <Link href="/projects" className="text-link">Explore design directions</Link>
+            <Link href="/approach" className="text-link">Explore our approach</Link>
           </div>
         </div>
       </section>
