@@ -21,7 +21,7 @@ export default async function ContactPage({ searchParams }: ContactPageProps) {
   const initialProjectType = service ? serviceTypes[service] ?? "" : "";
 
   return (
-    <main className="inner-page contact-page">
+    <main id="main-content" className="inner-page contact-page">
       <section className="inner-page-heading section-shell">
         <h1>Every considered space begins with a conversation.</h1>
         <div className="inner-page-intro">
