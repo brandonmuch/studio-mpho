@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function AboutPage() {
   return (
-    <main className="inner-page studio-page about-page">
+    <main id="main-content" className="inner-page studio-page about-page">
       <section className="inner-page-heading section-shell">
         <h1>Spaces should feel as considered as they look.</h1>
         <div className="inner-page-intro">
