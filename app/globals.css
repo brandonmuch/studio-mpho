@@ -2628,18 +2628,14 @@ footer.site-footer .footer-inner {
 }
 
 
-/* Softer editorial text on dark surfaces, with the footer and key controls retaining crisp white. */
+/* Studio Mpho keeps primary text pure white, with apricot reserved for accents. */
 :root {
-  --foreground: #e9e4dc;
-  --muted: #c8c0b6;
+  --foreground: #ffffff;
+  --muted: #ffe6a7;
 }
 
 body {
-  color: #e9e4dc;
-}
-
-body *:not(svg):not(path):not(.button-with-icon__icon) {
-  color: #e9e4dc !important;
+  color: #ffffff;
 }
 
 /* The mobile menu is a light panel, so its close label and navigation stay black. */
