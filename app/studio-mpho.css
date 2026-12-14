@@ -2025,3 +2025,11 @@ body :is(h1, h2, h3, h4, h5, h6, p, span, small, strong, em, label, li, a, block
 #studio-mpho-mobile-menu .mobile-menu-visual-caption small {
   color: #ffffff !important;
 }
+
+
+/* Keep the Menu / Close label dark on its light mobile control. */
+@media (max-width: 640px) {
+  .mobile-menu-toggle > span:first-child {
+    color: #111111 !important;
+  }
+}
