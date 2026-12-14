@@ -1257,3 +1257,31 @@ body {
 .services-page .service-process{padding-top:65px}
 @media(max-width:900px){.services-morph-grid{grid-template-columns:1fr;max-width:680px;margin:0 auto}.services-morph-item .rmc-card{height:min(590px,calc(100svh - 90px))!important}.service-capability-columns{grid-template-columns:1fr}}
 @media(max-width:640px){.services-feature{padding-top:10px;padding-bottom:78px}.services-feature-heading{display:block;margin-bottom:25px}.services-feature-heading h2{font-size:42px}.services-feature-heading>p{margin-top:15px}.services-morph-grid{gap:30px}.services-morph-item .rmc-card{height:min(560px,calc(100svh - 100px))!important}.service-capability-columns>article{padding:26px 20px}.service-capability-columns>article>h3{font-size:42px}}
+
+/* The morph card intentionally changes to a light face when opened.
+   Restore its dark ink against that surface, overriding the site's dark-surface white-text rule. */
+.rmc-card .rmc-inkd .rmc-t,
+.rmc-card .rmc-inkd .rmc-sv,
+.rmc-card .rmc-btn .rmc-bl-d {
+  color: #171614 !important;
+}
+.rmc-card .rmc-inkd .rmc-a {
+  color: #34312d !important;
+}
+.rmc-card .rmc-inkd .rmc-sl,
+.rmc-card .rmc-syn {
+  color: #625c54 !important;
+}
+.rmc-card .rmc-inkl .rmc-t,
+.rmc-card .rmc-inkl .rmc-sv,
+.rmc-card .rmc-inkl .rmc-a,
+.rmc-card .rmc-inkl .rmc-sl,
+.rmc-card .rmc-btn .rmc-bl-l {
+  color: #ffffff !important;
+}
+.rmc-card .rmc-inkd .rmc-t,
+.rmc-card .rmc-inkd .rmc-sv,
+.rmc-card .rmc-inkd .rmc-a,
+.rmc-card .rmc-inkd .rmc-sl {
+  text-shadow: none !important;
+}
