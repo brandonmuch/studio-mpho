@@ -2035,7 +2035,15 @@ body :is(h1, h2, h3, h4, h5, h6, p, span, small, strong, em, label, li, a, block
 }
 
 
-/* White action button for the homepage studio introduction. */
+/* Discover the studio: white label on a dark, high-contrast button. */
+.home-introduction-copy > .text-link,
+.home-introduction-copy > .text-link *,
+.home-introduction-copy > .text-link:hover,
+.home-introduction-copy > .text-link:hover *,
+.home-introduction-copy > .text-link:focus-visible,
+.home-introduction-copy > .text-link:focus-visible * {
+  color: #ffffff !important;
+}
 .home-introduction-copy > .text-link,
 .home-introduction-copy > .text-link:hover,
 .home-introduction-copy > .text-link:focus-visible {
@@ -2046,14 +2054,12 @@ body :is(h1, h2, h3, h4, h5, h6, p, span, small, strong, em, label, li, a, block
   padding: 0 22px;
   border: 0 !important;
   border-radius: 999px;
-  background: #ffffff !important;
-  color: #432818 !important;
+  background: #432818 !important;
   text-decoration: none !important;
   opacity: 1 !important;
 }
 .home-introduction-copy > .text-link:hover {
-  background: #ffe6a7 !important;
-  color: #432818 !important;
+  background: #6f1d1b !important;
 }
 .home-introduction-copy > .text-link:focus-visible {
   outline: 2px solid #ffffff !important;
