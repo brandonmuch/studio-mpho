@@ -1675,13 +1675,13 @@ main.inner-page p:not(.rmc-syn):not(.service-sector-lead):not(.services-concept-
 
 /* Services page final palette pass, following UI/UX Pro Max contrast and touch guidance. */
 .services-page .service-capability-columns .service-list article {
-  background: #171311 !important;
+  background: #4a3b34 !important;
   border: 0 !important;
   border-radius: 12px !important;
   padding: 18px 19px !important;
 }
 .services-page .service-capability-columns .service-list h4 {
-  color: #ffe6a7 !important;
+  color: #ffffff !important;
 }
 .services-page .service-capability-columns .service-list p {
   color: #ffffff !important;
