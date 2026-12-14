@@ -1979,3 +1979,49 @@ main.inner-page :is(h1, h2),
     justify-content: center;
   }
 }
+
+
+/* Mobile: a solid black header band keeps the Studio Mpho wordmark visible over imagery. */
+@media (max-width: 640px) {
+  .site-header::before {
+    content: "" !important;
+    display: block !important;
+    position: fixed !important;
+    z-index: 0 !important;
+    top: 0 !important;
+    right: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: calc(env(safe-area-inset-top, 0px) + 72px) !important;
+    background: #000000 !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+    -webkit-mask-image: none !important;
+    mask-image: none !important;
+    pointer-events: none !important;
+  }
+
+  .site-brand {
+    z-index: 80 !important;
+  }
+
+  .mobile-menu-toggle {
+    z-index: 95 !important;
+  }
+}
+
+/* Studio Mpho text uses pure white, not softened ivory, across page content.
+   The light mobile menu remains black for legibility; the image caption stays white. */
+body :is(h1, h2, h3, h4, h5, h6, p, span, small, strong, em, label, li, a, blockquote, figcaption, dt, dd, th, td, legend, summary) {
+  color: #ffffff !important;
+}
+
+#studio-mpho-mobile-menu .mobile-menu-content,
+#studio-mpho-mobile-menu .mobile-menu-content * {
+  color: #111111 !important;
+}
+#studio-mpho-mobile-menu .mobile-menu-visual-caption,
+#studio-mpho-mobile-menu .mobile-menu-visual-caption strong,
+#studio-mpho-mobile-menu .mobile-menu-visual-caption small {
+  color: #ffffff !important;
+}
