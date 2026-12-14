@@ -1293,7 +1293,9 @@ body .rmc-card {
 
 
 /* Studio Mpho primary action: a restrained, warm glow in the studio palette. */
-:where(.mpho-glow-button, .studio-cta, .tw-shutter-hero__cta) {
+.mpho-glow-button,
+.studio-cta,
+.tw-shutter-hero__cta {
   position: relative !important;
   isolation: isolate;
   display: inline-flex;
@@ -1305,7 +1307,7 @@ body .rmc-card {
   border: 1px solid rgba(187,149,87,.48) !important;
   border-radius: 999px !important;
   background: #6f1d1b !important;
-  color: #ffe6a7 !important;
+  color: #ffffff !important;
   font-family: var(--font-manrope), Manrope, Arial, sans-serif !important;
   font-size: 12px;
   font-weight: 650;
@@ -1318,7 +1320,9 @@ body .rmc-card {
   cursor: pointer;
 }
 
-:where(.mpho-glow-button, .studio-cta, .tw-shutter-hero__cta)::before {
+.mpho-glow-button::before,
+.studio-cta::before,
+.tw-shutter-hero__cta::before {
   content: "";
   position: absolute;
   z-index: -1;
@@ -1340,29 +1344,38 @@ body .rmc-card {
   transition: opacity .28s ease;
 }
 
-:where(.mpho-glow-button, .studio-cta, .tw-shutter-hero__cta):hover {
+.mpho-glow-button:hover,
+.studio-cta:hover,
+.tw-shutter-hero__cta:hover {
   transform: translateY(-1px);
   border-color: rgba(255,230,167,.68) !important;
   background: #6f1d1b !important;
-  color: #ffe6a7 !important;
+  color: #ffffff !important;
   box-shadow: inset 0 1px 0 rgba(255,230,167,.16), 0 0 0 1px rgba(187,149,87,.12), 0 5px 20px rgba(67,40,24,.25) !important;
 }
 
-:where(.mpho-glow-button, .studio-cta, .tw-shutter-hero__cta):hover::before {
+.mpho-glow-button:hover::before,
+.studio-cta:hover::before,
+.tw-shutter-hero__cta:hover::before {
   opacity: .38;
   animation: studio-mpho-glow-rotation 8s linear infinite;
 }
 
-:where(.mpho-glow-button, .studio-cta, .tw-shutter-hero__cta):active {
+.mpho-glow-button:active,
+.studio-cta:active,
+.tw-shutter-hero__cta:active {
   transform: translateY(0);
 }
 
-:where(.mpho-glow-button, .studio-cta, .tw-shutter-hero__cta):focus-visible {
+.mpho-glow-button:focus-visible,
+.studio-cta:focus-visible,
+.tw-shutter-hero__cta:focus-visible {
   outline: 2px solid #ffe6a7 !important;
   outline-offset: 4px;
 }
 
-:where(.mpho-glow-button, .studio-cta, .tw-shutter-hero__cta):disabled,
+.mpho-glow-button:disabled,
+.enquiry-next:disabled,
 .mpho-glow-button[aria-disabled="true"] {
   opacity: .56;
   cursor: not-allowed;
@@ -1411,8 +1424,12 @@ body .rmc-card {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  :where(.mpho-glow-button, .studio-cta, .tw-shutter-hero__cta),
-  :where(.mpho-glow-button, .studio-cta, .tw-shutter-hero__cta)::before,
+  .mpho-glow-button,
+  .mpho-glow-button::before,
+  .studio-cta,
+  .studio-cta::before,
+  .tw-shutter-hero__cta,
+  .tw-shutter-hero__cta::before,
   #studio-mpho-mobile-menu .mobile-menu-cta,
   #studio-mpho-mobile-menu .mobile-menu-cta::before {
     animation: none !important;
