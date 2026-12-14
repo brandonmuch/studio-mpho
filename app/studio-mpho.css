@@ -2033,3 +2033,29 @@ body :is(h1, h2, h3, h4, h5, h6, p, span, small, strong, em, label, li, a, block
     color: #111111 !important;
   }
 }
+
+
+/* White action button for the homepage studio introduction. */
+.home-introduction-copy > .text-link,
+.home-introduction-copy > .text-link:hover,
+.home-introduction-copy > .text-link:focus-visible {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 22px;
+  border: 0 !important;
+  border-radius: 999px;
+  background: #ffffff !important;
+  color: #432818 !important;
+  text-decoration: none !important;
+  opacity: 1 !important;
+}
+.home-introduction-copy > .text-link:hover {
+  background: #ffe6a7 !important;
+  color: #432818 !important;
+}
+.home-introduction-copy > .text-link:focus-visible {
+  outline: 2px solid #ffffff !important;
+  outline-offset: 4px;
+}
