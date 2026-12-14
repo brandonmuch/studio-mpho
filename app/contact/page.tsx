@@ -52,7 +52,6 @@ export default async function ContactPage({ searchParams }: ContactPageProps) {
           <ProjectEnquiryForm initialProjectType={initialProjectType} />
         </div>
       </section>
-      <p className="contact-location section-shell">Studio Mpho · Harare, Zimbabwe</p>
     </main>
   );
 }
