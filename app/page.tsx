@@ -4,7 +4,7 @@ import Hero from "@/components/sections/Hero";
 
 export default function HomePage() {
   return (
-    <main className="home-page">
+    <main id="main-content" className="home-page">
       <Hero />
 
       <section className="home-introduction section-shell">
