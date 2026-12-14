@@ -7,13 +7,15 @@ export default function HomePage() {
     <main id="main-content" className="home-page">
       <Hero />
 
-      <section className="home-introduction section-shell">
+      <section className="home-introduction" aria-label="About Studio Mpho">
+        <div className="home-introduction-inner section-shell">
         <div className="home-introduction-heading">
           <h2>Luxury is found in the feeling of a space, not simply the things inside it.</h2>
         </div>
         <div className="home-introduction-copy">
           <p>Studio Mpho is a Harare-based interior design studio creating thoughtful residential and commercial spaces. We bring architecture, material, light and furnishings into conversation to shape interiors with a clear point of view.</p>
           <Link href="/about" className="text-link">Discover the studio</Link>
+        </div>
         </div>
       </section>
 
