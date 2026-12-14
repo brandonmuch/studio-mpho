@@ -3070,7 +3070,7 @@ body .button-primary * {
   height: 100svh;
 }
 .tw-shutter-hero h1 {
-  font-family: var(--font-cormorant), Georgia, serif !important;
+  font-family: var(--font-manrope), Manrope, Arial, sans-serif !important;
   font-style: normal !important;
   font-weight: 400;
   letter-spacing: -.035em;
