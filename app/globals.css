@@ -6,23 +6,23 @@
   --color-foreground: #f1ede7;
   --font-sans: var(--font-manrope), Arial, Helvetica, sans-serif;
   --font-serif: var(--font-manrope), Arial, Helvetica, sans-serif;
-  /* Typography scale: 16px base × Perfect Fourth (1.333). */
-  --text-xs: 0.563rem;
-  --text-sm: 0.750rem;
-  --text-base: 1rem;
-  --text-lg: 1.333rem;
-  --text-xl: 1.777rem;
-  --text-2xl: 2.369rem;
-  --text-3xl: 3.158rem;
-  --text-4xl: 4.209rem;
-  --text-5xl: 5.610rem;
-  --text-6xl: 7.478rem;
-  --text-7xl: 9.966rem;
-  --text-8xl: 13.280rem;
-  --text-9xl: 17.699rem;
+  /* Typography scale: 18px base × Major Third (1.250), tuned for comfortable reading. */
+  --text-xs: 0.720rem;
+  --text-sm: 0.900rem;
+  --text-base: 1.125rem;
+  --text-lg: 1.406rem;
+  --text-xl: 1.758rem;
+  --text-2xl: 2.197rem;
+  --text-3xl: 2.747rem;
+  --text-4xl: 3.433rem;
+  --text-5xl: 4.292rem;
+  --text-6xl: 5.364rem;
+  --text-7xl: 6.711rem;
+  --text-8xl: 8.389rem;
+  --text-9xl: 10.486rem;
   --line-height-none: 1.1;
 }
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:110px;background:var(--background)}body{margin:0;background:var(--background);color:var(--foreground);font-family:var(--font-sans);font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit}img{display:block}::selection{background:#6a3b43;color:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:110px;background:var(--background)}body{margin:0;background:var(--background);color:var(--foreground);font-family:var(--font-sans);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit}img{display:block}::selection{background:#6a3b43;color:#fff}
 .site-header{position:relative;z-index:70}.brand-lockup{position:fixed;z-index:70;top:6px;left:clamp(20px,4vw,58px);display:flex;align-items:center;gap:11px;color:#efe5d8}.brand-logo-image{width:96px;height:96px;object-fit:contain;mix-blend-mode:screen}.brand-symbol{width:37px;height:37px;display:grid;place-items:center;color:var(--gold)}.brand-symbol svg{width:100%;height:100%}.brand-wording{display:flex;flex-direction:column;line-height:1;gap:6px}.brand-name{font:24px/1 var(--font-editorial);letter-spacing:.2em}.brand-caption{font-size:7px;letter-spacing:.18em;color:#d0c2b1}
 .tubelight-pill{background:rgba(19,17,16,.68);border-color:rgba(225,212,195,.22);box-shadow:0 14px 45px rgba(0,0,0,.26)}.tubelight-link{color:rgba(242,235,226,.72);min-width:82px}.tubelight-link:hover,.tubelight-link.is-active{color:#f7eee3}.tubelight-active{background:rgba(182,154,114,.13)}.tubelight-glow{position:absolute;top:-6px;left:50%;width:26px;height:2px;transform:translateX(-50%);border-radius:20px;background:#c6a77b;box-shadow:0 0 15px 5px rgba(182,154,114,.28)}
 .button{display:inline-flex;align-items:center;justify-content:center;gap:16px;min-height:50px;padding:0 22px;border-radius:999px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;transition:transform .25s ease,background .25s ease,color .25s ease}.button:hover{transform:translateY(-2px)}.button-primary{background:#4D2108;color:#ffffff}.button-primary:hover{background:#381806}.button-secondary{border:1px solid rgba(232,220,207,.3);color:#f1ede7}.button-secondary:hover{background:rgba(255,255,255,.08)}
