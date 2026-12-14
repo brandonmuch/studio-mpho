@@ -1671,3 +1671,60 @@ main.home-page p:not(.rmc-syn),
 main.inner-page p:not(.rmc-syn):not(.service-sector-lead):not(.services-concept-note):not(.services-morph-hint) {
   color: #ffffff !important;
 }
+
+
+/* Services page final palette pass, following UI/UX Pro Max contrast and touch guidance. */
+.services-page .service-capability-columns .service-list article {
+  background: #171311 !important;
+  border: 0 !important;
+  border-radius: 12px !important;
+  padding: 18px 19px !important;
+}
+.services-page .service-capability-columns .service-list h4 {
+  color: #ffe6a7 !important;
+}
+.services-page .service-capability-columns .service-list p {
+  color: #ffffff !important;
+  font-size: 14px !important;
+  line-height: 1.7 !important;
+}
+
+/* High-contrast apricot action on the wine panels. */
+.services-page .service-capability-cta {
+  min-height: 48px !important;
+  padding-inline: 22px !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  background: #ffe6a7 !important;
+  color: #432818 !important;
+  box-shadow: 0 5px 18px rgba(24, 10, 10, .22) !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  transition: background-color .18s ease, transform .18s ease, box-shadow .18s ease !important;
+}
+.services-page .service-capability-cta:hover {
+  background: #f6d98f !important;
+  color: #432818 !important;
+  transform: translateY(-1px);
+  box-shadow: 0 7px 20px rgba(24, 10, 10, .28) !important;
+}
+.services-page .service-capability-cta:focus-visible {
+  outline: 2px solid #ffffff !important;
+  outline-offset: 4px;
+}
+@media (max-width: 640px) {
+  .services-page .service-capability-columns .service-list p {
+    font-size: 16px !important;
+    line-height: 1.65 !important;
+  }
+  .services-page .service-capability-cta {
+    width: 100%;
+    min-height: 48px !important;
+    justify-content: center;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .services-page .service-capability-cta {
+    transition: none !important;
+  }
+}
