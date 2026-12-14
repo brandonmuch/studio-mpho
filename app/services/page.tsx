@@ -28,7 +28,7 @@ function ServiceList({ items }: { items: string[][] }) {
     <div className="service-list">
       {items.map(([title, description]) => (
         <article key={title}>
-          <h3>{title}</h3>
+          <h4>{title}</h4>
           <p>{description}</p>
         </article>
       ))}
@@ -38,7 +38,7 @@ function ServiceList({ items }: { items: string[][] }) {
 
 export default function ServicesPage() {
   return (
-    <main className="inner-page services-page">
+    <main id="main-content" className="inner-page services-page">
       <section className="inner-page-heading section-shell">
         <h1>Interiors, considered from every angle.</h1>
         <div className="inner-page-intro">
@@ -61,19 +61,19 @@ export default function ServicesPage() {
           <p>The scope is shaped around the property, the brief and the level of design support required.</p>
         </div>
         <div className="service-capability-columns">
-          <article id="residential">
-            <h3>Residential interiors</h3>
+          <article id="residential" className="service-capability-card service-capability-card-residential" aria-labelledby="residential-services-title">
+            <h3 id="residential-services-title">Residential interiors</h3>
             <p className="service-sector-lead">A home should feel unmistakably yours.</p>
             <p>From a single room to a more considered whole-home direction, we shape spaces around the people who live in them. The aim is a home that feels natural to move through, comfortable to inhabit and quietly distinctive.</p>
             <ServiceList items={residentialServices} />
-            <Link href="/contact?service=residential" className="text-link">Discuss a residential project</Link>
+            <ButtonWithIcon href="/contact?service=residential" label="Discuss a residential project" className="service-capability-cta" />
           </article>
-          <article id="commercial">
-            <h3>Commercial interiors</h3>
+          <article id="commercial" className="service-capability-card service-capability-card-commercial" aria-labelledby="commercial-services-title">
+            <h3 id="commercial-services-title">Commercial interiors</h3>
             <p className="service-sector-lead">A space speaks before a word is said.</p>
             <p>For businesses, the interior is part of the experience. We consider how a space welcomes people, supports its purpose and expresses the character of the brand or organisation within it.</p>
             <ServiceList items={commercialServices} />
-            <Link href="/contact?service=commercial" className="text-link">Discuss a commercial project</Link>
+            <ButtonWithIcon href="/contact?service=commercial" label="Discuss a commercial project" className="service-capability-cta" />
           </article>
         </div>
       </section>
