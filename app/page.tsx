@@ -54,12 +54,12 @@ export default function HomePage() {
           <div>
             <h2>A considered mix of material, light and form.</h2>
             <p>Stone with a natural edge. Timber with visible grain. Textiles that invite touch. Light that brings a surface to life. The details are what give an interior its depth and individuality.</p>
-            <Link href="/approach" className="text-link">Explore our approach</Link>
+            <Link href="/services" className="text-link">Explore our services</Link>
           </div>
         </div>
       </section>
 
-      <section className="home-approach section-shell">
+      <section className="home-process section-shell">
         <div className="home-section-heading">
           <h2>Thoughtful from the first conversation.</h2>
           <p>A good result is built on a clear understanding of the people, purpose and possibilities behind each space.</p>

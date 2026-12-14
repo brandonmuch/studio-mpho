@@ -126,7 +126,7 @@ const R_IN = R_OUT - INSET
 const OMEGA = 6
 
 const css =
-  ".rmc-card{position:relative;flex:none;max-width:100%;overflow:hidden;border-radius:22px;contain:layout paint;isolation:isolate;background:#fff;font-family:Geist,'Inter',ui-sans-serif,system-ui,sans-serif;-webkit-tap-highlight-color:transparent;outline:none;box-shadow:0 28px 60px -24px rgba(0,0,0,.45),0 0 0 1px rgba(0,0,0,.06)}" +
+  ".rmc-card{position:relative;flex:none;max-width:100%;overflow:hidden;border-radius:22px;contain:layout paint;isolation:isolate;background:#fff;font-family:var(--font-manrope),Manrope,ui-sans-serif,system-ui,sans-serif;-webkit-tap-highlight-color:transparent;outline:none;box-shadow:0 28px 60px -24px rgba(0,0,0,.45),0 0 0 1px rgba(0,0,0,.06)}" +
   ".rmc-card *,.rmc-card *::before,.rmc-card *::after{box-sizing:border-box}" +
   ".rmc-card img{max-width:none}" +
   ".rmc-card:focus-visible{box-shadow:0 28px 60px -24px rgba(0,0,0,.45),0 0 0 2px #876c53}" +
@@ -181,7 +181,7 @@ const css =
   "@container (max-width:340px){.rmc-ghost-a .rmc-gstats{grid-template-columns:repeat(4,auto);justify-content:space-between}.rmc-ghost-a .rmc-gstat{padding:0 0 0 10px}}" +
   "@container (max-width:380px){.rmc-ghost-b .rmc-gbtn{flex:1 1 100%;margin-left:0}}"+
   ".rmc-card{font-family:var(--font-manrope),ui-sans-serif,system-ui,sans-serif}"+
-  ".rmc-card .rmc-t{font-family:var(--font-cormorant),Georgia,serif;letter-spacing:-.035em;line-height:1.02}"+
+  ".rmc-card .rmc-t{font-family:var(--font-manrope),Manrope,Arial,sans-serif;letter-spacing:-.035em;line-height:1.02}"+
   ".rmc-card .rmc-syn{font-family:var(--font-manrope),ui-sans-serif,system-ui,sans-serif}"+
   ".rmc-card:focus-visible{box-shadow:0 28px 60px -24px rgba(0,0,0,.45),0 0 0 2px #876c53}"
 

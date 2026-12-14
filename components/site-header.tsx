@@ -4,12 +4,11 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
-import { House, Layers3, Sparkles, Info, Mail } from "lucide-react";
+import { House, Sparkles, Info, Mail } from "lucide-react";
 import { NavBar, type NavItem } from "@/components/ui/tubelight-navbar";
 
 const navItems: NavItem[] = [
   { name: "Home", url: "/", icon: House },
-  { name: "Approach", url: "/approach", icon: Layers3 },
   { name: "Services", url: "/services", icon: Sparkles },
   { name: "About", url: "/about", icon: Info },
   { name: "Contact", url: "/contact", icon: Mail },
@@ -84,7 +83,7 @@ export function SiteHeader() {
               </div>
               <nav className="mobile-menu-links" aria-label="Main navigation">
                 {navItems.map((item) => {
-                  const active = pathname === item.url || (item.url === "/approach" && pathname.startsWith("/approach/"));
+                  const active = pathname === item.url;
                   return (
                     <Link href={item.url} key={item.url} onClick={closeMenu} aria-current={active ? "page" : undefined}>
                       {item.name}

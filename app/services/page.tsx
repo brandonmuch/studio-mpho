@@ -82,7 +82,6 @@ export default function ServicesPage() {
         <div>
           <h2>Good design starts with a good brief.</h2>
           <p>Every commission is different. The scope, deliverables and level of design support are shaped around the property, its purpose and what you need from the studio. We begin by understanding the space, then agree on the appropriate next steps.</p>
-          <Link href="/approach" className="text-link">Understand our approach</Link>
         </div>
         <div className="service-process-image">
           <Image src="/stitch/materials-still-life.jpg" alt="A curated arrangement of stone, timber, metal and fabric samples" fill sizes="(max-width: 760px) 100vw, 42vw" />

@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
-import { Cormorant_Garamond, Manrope } from "next/font/google";
+import { Manrope } from "next/font/google";
 import "./globals.css";
 import "./studio-mpho.css";
 import { SiteHeader } from "@/components/site-header";
@@ -48,5 +48,5 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {
-  return <html lang="en"><body className={`${manrope.variable} ${cormorant.variable}`}><SiteHeader />{children}<SiteFooter /></body></html>;
+  return <html lang="en"><body className={manrope.variable}><SiteHeader />{children}<SiteFooter /></body></html>;
 }

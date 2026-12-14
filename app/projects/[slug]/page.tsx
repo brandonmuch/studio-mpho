@@ -1,5 +1,5 @@
 import { redirect } from "next/navigation";
 
 export default function PrivateProjectRoute() {
-  redirect("/approach");
+  redirect("/services");
 }
