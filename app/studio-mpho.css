@@ -2059,3 +2059,20 @@ body :is(h1, h2, h3, h4, h5, h6, p, span, small, strong, em, label, li, a, block
   outline: 2px solid #ffffff !important;
   outline-offset: 4px;
 }
+
+
+/* Closing hero CTA: force dark label text, including nested spans/icons. */
+.home-closing-content .studio-cta,
+.home-closing-content .studio-cta *,
+.home-closing-content .studio-cta:hover,
+.home-closing-content .studio-cta:hover *,
+.home-closing-content .studio-cta:focus-visible,
+.home-closing-content .studio-cta:focus-visible * {
+  color: #000000 !important;
+}
+.home-closing-content .studio-cta {
+  background: #ffffff !important;
+}
+.home-closing-content .studio-cta:hover {
+  background: #ffe6a7 !important;
+}
